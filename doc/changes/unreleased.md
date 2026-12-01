@@ -20,6 +20,7 @@
 - #117: Updated `exasol-toolbox` to 10.0.0
 - #119: Updated `exasol-toolbox` to 10.2.0 and re-enabled `check-workflows` in `checks.yml`
 - #138: Removed support for Python 3.10 and update exasol-toolbox to 12.0.0
+- Removed support for Python < 3.11.5 and update exasol-toolbox to 13.0.0
 
 ## Internal
 
